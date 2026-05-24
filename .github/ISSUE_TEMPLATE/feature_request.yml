@@ -1,0 +1,34 @@
+name: Feature Request
+description: 提出一个新功能建议
+title: "[Feature]: "
+labels: ["enhancement"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: "感谢你提出新功能建议！"
+  - type: textarea
+    id: problem
+    attributes:
+      label: 解决的问题
+      description: 这个功能解决什么问题？
+      placeholder: 当我想...的时候，总是很困扰因为...
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: 建议的方案
+      description: 你期望的方案是什么
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 备选方案
+      description: 你考虑过哪些其他方案
+  - type: textarea
+    id: context
+    attributes:
+      label: 补充信息
+      description: 其他想要补充的内容

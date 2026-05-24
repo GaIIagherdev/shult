@@ -1,0 +1,54 @@
+name: Bug Report
+description: 报告一个 Bug
+title: "[Bug]: "
+labels: ["bug"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: "感谢你花时间报告 Bug！"
+  - type: textarea
+    id: description
+    attributes:
+      label: 描述
+      description: 清晰描述你遇到的问题
+      placeholder: 发生了什么？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 如何触发这个 Bug
+      placeholder: |
+        1. 打开 App
+        2. 点击...
+        3. 出现错误
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为
+      description: 你期望发生什么
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 截图
+      description: 如有截图，请在此粘贴
+  - type: input
+    id: device
+    attributes:
+      label: 设备信息
+      placeholder: "例如: Google Pixel 8, Android 15"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App 版本
+      placeholder: "例如: 1.0.0"
+    validations:
+      required: true
